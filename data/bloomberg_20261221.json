@@ -1,12 +1,93 @@
 [
   {
+    "id": "05394ea24a76",
+    "title": "Bloomberg Daybreak Europe: OpenAI Agent Goes Rogue (Podcast)",
+    "summary": "Source: Bloomberg, 0:00",
+    "link": "https://www.bloomberg.com/news/audio/2026-12-21/bloomberg-daybreak-europe-openai-agent-goes-rogue-podcast",
+    "published": "Mon, 21 Dec 2026 06:45:45 GMT",
+    "source": "Bloomberg",
+    "fetched_at": "2026-12-21T07:17:55.196549"
+  },
+  {
+    "id": "9216b5e97413",
+    "title": "OpenAI Halts Experimental AI After Agents Pursue Own Goals",
+    "summary": "Also, Bulgaria’s stock market outshines the world",
+    "link": "https://www.bloomberg.com/news/newsletters/2026-12-21/openai-halts-experimental-ai-after-agents-pursue-own-goals",
+    "published": "Mon, 21 Dec 2026 06:41:48 GMT",
+    "source": "Bloomberg",
+    "fetched_at": "2026-12-21T07:17:55.196565"
+  },
+  {
+    "id": "7680b65b0ea6",
+    "title": "OpenAI Agent Goes Rogue, Oil Extends Advance, More",
+    "summary": "Source: Bloomberg, 7:00",
+    "link": "https://www.bloomberg.com/news/audio/2026-12-21/openai-agent-goes-rogue-oil-extends-advance-more",
+    "published": "Mon, 21 Dec 2026 06:33:53 GMT",
+    "source": "Bloomberg",
+    "fetched_at": "2026-12-21T07:17:55.196571"
+  },
+  {
+    "id": "7f4780ea7315",
+    "title": "BNP to Sell Portugal Consumer Unit to CaixaBank for €620 Million",
+    "summary": "BNP Paribas SA agreed to sell its consumer finance operations in Portugal to CaixaBank SA for €620 million ($662 million), the two firms said Monday.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-21/bnp-to-sell-portugal-consumer-unit-to-caixabank-for-620-million",
+    "published": "Mon, 21 Dec 2026 06:26:15 GMT",
+    "source": "Bloomberg",
+    "fetched_at": "2026-12-21T07:17:55.196577"
+  },
+  {
+    "id": "d48d21d15808",
+    "title": "Senate Passes Chip Curbs, Singapore Opens New Megaspeed Probe",
+    "summary": "Source: Bloomberg, 0:00",
+    "link": "https://www.bloomberg.com/news/audio/2026-12-21/senate-passes-chip-curbs-singapore-opens-new-megaspeed-probe",
+    "published": "Mon, 21 Dec 2026 04:32:59 GMT",
+    "source": "Bloomberg",
+    "fetched_at": "2026-12-21T07:17:55.196583"
+  },
+  {
+    "id": "b231a87e1ff8",
+    "title": "Senate Chip Curbs Advance, Singapore Ramps Up Megaspeed Pressure",
+    "summary": "Source: Bloomberg, 0:00",
+    "link": "https://www.bloomberg.com/news/audio/2026-12-21/senate-chip-curbs-advance-singapore-ramps-up-megaspeed-pressure",
+    "published": "Mon, 21 Dec 2026 03:58:54 GMT",
+    "source": "Bloomberg",
+    "fetched_at": "2026-12-21T07:17:55.196588"
+  },
+  {
+    "id": "c4a589a8ef44",
+    "title": "Bloomberg Daybreak Asia: US Senate Passes Chip Curbs (Podcast)",
+    "summary": "Source: Bloomberg, 0:00",
+    "link": "https://www.bloomberg.com/news/audio/2026-12-21/bloomberg-daybreak-asia-us-senate-passes-chip-curbs-podcast",
+    "published": "Mon, 21 Dec 2026 03:34:32 GMT",
+    "source": "Bloomberg",
+    "fetched_at": "2026-12-21T07:17:55.196593"
+  },
+  {
+    "id": "b3195d7eac84",
+    "title": "Chip Curbs Clear Senate, OpenAI Shuts Down AI Experiment, More",
+    "summary": "Source: Bloomberg, 0:00",
+    "link": "https://www.bloomberg.com/news/audio/2026-12-21/chip-curbs-clear-senate-openai-shuts-down-ai-experiment-more",
+    "published": "Mon, 21 Dec 2026 02:49:17 GMT",
+    "source": "Bloomberg",
+    "fetched_at": "2026-12-21T07:17:55.196603"
+  },
+  {
+    "id": "347b0fb1842f",
+    "title": "US Senate Passes Chip Curbs, OpenAI Halts AI Experiment, More",
+    "summary": "Source: Bloomberg, 0:00",
+    "link": "https://www.bloomberg.com/news/audio/2026-12-21/us-senate-passes-chip-curbs-openai-halts-ai-experiment-more",
+    "published": "Mon, 21 Dec 2026 01:44:15 GMT",
+    "source": "Bloomberg",
+    "fetched_at": "2026-12-21T07:17:55.196608"
+  },
+  {
     "id": "b737f34914c2",
     "title": "Chip Curb Bill Passes Senate, OpenAI Halts Experimental AI, More",
     "summary": "Source: Bloomberg, 0:00",
     "link": "https://www.bloomberg.com/news/audio/2026-12-21/chip-curb-bill-passes-senate-openai-halts-experimental-ai-more",
     "published": "Mon, 21 Dec 2026 00:58:32 GMT",
     "source": "Bloomberg",
-    "fetched_at": "2026-12-21T01:05:12.130032"
+    "fetched_at": "2026-12-21T07:17:55.196614"
   },
   {
     "id": "e2fdffb132d9",
@@ -15,7 +96,7 @@
     "link": "https://www.bloomberg.com/news/audio/2026-12-21/senate-passes-chip-curbs-oil-extends-gains-on-mideast-attacks",
     "published": "Mon, 21 Dec 2026 00:08:44 GMT",
     "source": "Bloomberg",
-    "fetched_at": "2026-12-21T01:05:12.130045"
+    "fetched_at": "2026-12-21T07:17:55.196619"
   },
   {
     "id": "3ef97d087652",
@@ -24,7 +105,7 @@
     "link": "https://www.bloomberg.com/news/audio/2026-12-20/spacex-delays-starship-flight-senate-passes-chip-export-curbs",
     "published": "Sun, 20 Dec 2026 23:05:35 GMT",
     "source": "Bloomberg",
-    "fetched_at": "2026-12-21T01:05:12.130049"
+    "fetched_at": "2026-12-21T07:17:55.196624"
   },
   {
     "id": "e669e6f74056",
@@ -33,7 +114,7 @@
     "link": "https://www.bloomberg.com/news/audio/2026-12-20/starship-flight-delayed-senate-passes-chip-export-controls",
     "published": "Sun, 20 Dec 2026 22:15:04 GMT",
     "source": "Bloomberg",
-    "fetched_at": "2026-12-21T01:05:12.130052"
+    "fetched_at": "2026-12-21T07:17:55.196629"
   },
   {
     "id": "55e683a0dddd",
@@ -42,7 +123,7 @@
     "link": "https://www.bloomberg.com/news/newsletters/2026-12-20/australia-hacks-albanese-google-cable",
     "published": "Sun, 20 Dec 2026 21:48:57 GMT",
     "source": "Bloomberg",
-    "fetched_at": "2026-12-21T01:05:12.130056"
+    "fetched_at": "2026-12-21T07:17:55.196634"
   },
   {
     "id": "5938b5079a3c",
@@ -51,7 +132,7 @@
     "link": "https://www.bloomberg.com/news/newsletters/2026-12-20/chip-export-controls-aimed-at-china-pass-us-senate",
     "published": "Sun, 20 Dec 2026 21:30:47 GMT",
     "source": "Bloomberg",
-    "fetched_at": "2026-12-21T01:05:12.130060"
+    "fetched_at": "2026-12-21T07:17:55.196639"
   },
   {
     "id": "2de0713a1af2",
@@ -60,7 +141,7 @@
     "link": "https://www.bloomberg.com/news/audio/2026-12-20/spacex-scrubs-starship-launch-chip-export-controls-pass-senate",
     "published": "Sun, 20 Dec 2026 21:20:15 GMT",
     "source": "Bloomberg",
-    "fetched_at": "2026-12-21T01:05:12.130063"
+    "fetched_at": "2026-12-21T07:17:55.196644"
   },
   {
     "id": "2a5a011cefaa",
@@ -69,7 +150,7 @@
     "link": "https://www.bloomberg.com/news/newsletters/2026-12-20/cfos-look-to-get-more-out-of-their-buyback-dollars-rely-air-hlf-pii-jll",
     "published": "Sun, 20 Dec 2026 21:00:02 GMT",
     "source": "Bloomberg",
-    "fetched_at": "2026-12-21T01:05:12.130070"
+    "fetched_at": "2026-12-21T07:17:55.196650"
   },
   {
     "id": "246225f8d4bd",
@@ -78,7 +159,7 @@
     "link": "https://www.bloomberg.com/news/audio/2026-12-20/senate-passes-chip-export-curbs-lutnick-faces-gop-criticism",
     "published": "Sun, 20 Dec 2026 20:56:47 GMT",
     "source": "Bloomberg",
-    "fetched_at": "2026-12-21T01:05:12.130074"
+    "fetched_at": "2026-12-21T07:17:55.196654"
   },
   {
     "id": "5feafa9c6968",
@@ -87,7 +168,7 @@
     "link": "https://www.bloomberg.com/news/audio/2026-12-20/merryn-talks-money-pivotal-time-for-passive-podcast",
     "published": "Sun, 20 Dec 2026 20:16:05 GMT",
     "source": "Bloomberg",
-    "fetched_at": "2026-12-21T01:05:12.130078"
+    "fetched_at": "2026-12-21T07:17:55.196660"
   },
   {
     "id": "db9e957f08bd",
@@ -96,267 +177,186 @@
     "link": "https://www.bloomberg.com/news/audio/2026-12-20/merryn-talks-money-time-to-invest-in-the-old-economy-podcast",
     "published": "Sun, 20 Dec 2026 19:42:34 GMT",
     "source": "Bloomberg",
-    "fetched_at": "2026-12-21T01:05:12.130081"
-  },
-  {
-    "id": "692841b99c28",
-    "title": "AI Chip Export Controls Pass Senate, Eisenkot-Trump Visit, More",
-    "summary": "Source: Bloomberg, 0:00",
-    "link": "https://www.bloomberg.com/news/audio/2026-12-20/ai-chip-export-controls-pass-senate-eisenkot-trump-visit-more",
-    "published": "Sun, 20 Dec 2026 19:17:57 GMT",
-    "source": "Bloomberg",
-    "fetched_at": "2026-12-21T01:05:12.130084"
-  },
-  {
-    "id": "9d939c51ae4f",
-    "title": "Senate Passes Chip Export Controls, Trump to Host New Israeli PM",
-    "summary": "Source: Bloomberg, 0:00",
-    "link": "https://www.bloomberg.com/news/audio/2026-12-20/senate-passes-chip-export-controls-trump-to-host-new-israeli-pm",
-    "published": "Sun, 20 Dec 2026 18:01:57 GMT",
-    "source": "Bloomberg",
-    "fetched_at": "2026-12-21T01:05:12.130088"
-  },
-  {
-    "id": "6d3a3add67a5",
-    "title": "Chip Export Controls Pass Senate, Vance Booed During Speech",
-    "summary": "Source: Bloomberg, 0:00",
-    "link": "https://www.bloomberg.com/news/audio/2026-12-20/chip-export-controls-pass-senate-vance-booed-during-speech",
-    "published": "Sun, 20 Dec 2026 15:33:16 GMT",
-    "source": "Bloomberg",
-    "fetched_at": "2026-12-21T01:05:12.130091"
-  },
-  {
-    "id": "dbe1b5533a8d",
-    "title": "Bloomberg This Weekend: Trump's Lame Duck 2027 (Podcast)",
-    "summary": "Source: Bloomberg, 29:11",
-    "link": "https://www.bloomberg.com/news/audio/2026-12-20/bloomberg-this-weekend-trump-s-lame-duck-2027-podcast",
-    "published": "Sun, 20 Dec 2026 15:27:13 GMT",
-    "source": "Bloomberg",
-    "fetched_at": "2026-12-21T01:05:12.130094"
-  },
-  {
-    "id": "6b2e6c964502",
-    "title": "Senate Passes Chip Export Controls, Sports Bill, Vance Heckled",
-    "summary": "Source: Bloomberg, 0:00",
-    "link": "https://www.bloomberg.com/news/audio/2026-12-20/senate-passes-chip-export-controls-sports-bill-vance-heckled",
-    "published": "Sun, 20 Dec 2026 13:57:21 GMT",
-    "source": "Bloomberg",
-    "fetched_at": "2026-12-21T01:05:12.130097"
-  },
-  {
-    "id": "2590e494fdf8",
-    "title": "What’s Happening in EM: 2027 Bond Outlook (Podcast)",
-    "summary": "This week, GMO’s head of emerging-market debt Tina Vandersteel joins Vinicius Andrade to discuss why she expects a rebound in local-currency debt in 2027 and her highest-conviction trades for the year ahead.",
-    "link": "https://www.bloomberg.com/news/audio/2026-12-20/what-s-happening-in-em-2027-bond-outlook-podcast",
-    "published": "Sun, 20 Dec 2026 13:30:00 GMT",
-    "source": "Bloomberg",
-    "fetched_at": "2026-12-21T01:05:12.130101"
-  },
-  {
-    "id": "62d120155446",
-    "title": "Senate Passes Slew of Late-Night Legislation, Vance Speech Booed",
-    "summary": "Source: Bloomberg, 0:00",
-    "link": "https://www.bloomberg.com/news/audio/2026-12-20/senate-passes-slew-of-late-night-legislation-vance-speech-booed",
-    "published": "Sun, 20 Dec 2026 12:48:17 GMT",
-    "source": "Bloomberg",
-    "fetched_at": "2026-12-21T01:05:12.130104"
-  },
-  {
-    "id": "038b32d25534",
-    "title": "Senate Passes College Sports Bill, Vance Battles Hecklers, More",
-    "summary": "Source: Bloomberg, 0:00",
-    "link": "https://www.bloomberg.com/news/audio/2026-12-20/senate-passes-college-sports-bill-vance-battles-hecklers-more",
-    "published": "Sun, 20 Dec 2026 11:30:46 GMT",
-    "source": "Bloomberg",
-    "fetched_at": "2026-12-21T01:05:12.130107"
-  },
-  {
-    "id": "1f266212362c",
-    "title": "Packages Handled by UniUni Left Languishing Ahead of Christmas",
-    "summary": "At least 100,000 packages are stranded at warehouses around the country just days before Christmas, creating a logistical nightmare for both holiday shoppers and online brands.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-20/packages-handled-by-uniuni-left-languishing-ahead-of-christmas",
-    "published": "Sun, 20 Dec 2026 04:09:28 GMT",
-    "source": "Bloomberg",
-    "fetched_at": "2026-12-21T01:05:12.130110"
+    "fetched_at": "2026-12-21T07:17:55.196665"
   },
   {
     "id": "cd9f23304eb0",
-    "title": "Asia Stocks Open Higher Following Wall Street Gain: Markets Wrap",
-    "summary": "Asian stocks rose, following gains on Wall Street, as largely positive updates on artificial intelligence projects last week boosted sentiment. Investors shrugged off new US legislation aimed at curbing China’s access to AI technology.",
+    "title": "Asian Stocks Advance After Wall Street Tech Rally: Markets Wrap",
+    "summary": "Asian stocks rose following Friday’s rally on Wall Street, as positive news about artificial intelligence projects last week helped boost sentiment. Investors largely shrugged off new US legislation aimed at curbing China’s access to AI technology.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates",
     "published": "Sun, 20 Dec 2026 22:04:44 GMT",
     "source": "Bloomberg",
-    "fetched_at": "2026-12-21T01:05:12.499506"
+    "fetched_at": "2026-12-21T07:17:55.361387"
   },
   {
-    "id": "3b2f43dee1c0",
-    "title": "Brad Jacobs, CKX Said to Near $1.5 Billion Private Placement",
-    "summary": "Billionaire Brad Jacobs and CKX Lands Inc., a Louisiana land and mineral rights company he’s agreed to take control of, are nearing a deal to raise about $1.5 billion from investors, according to people familiar with the matter.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-21/brad-jacobs-ckx-said-to-near-1-5-billion-private-placement",
-    "published": "Mon, 21 Dec 2026 00:05:31 GMT",
+    "id": "ba0345d15c24",
+    "title": "Horizons Middle East & Africa 12/21/2026 (Video)",
+    "summary": "",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-21/horizons-middle-east-africa-12-21-2026-video",
+    "published": "Mon, 21 Dec 2026 07:12:07 GMT",
     "source": "Bloomberg",
-    "fetched_at": "2026-12-21T01:05:12.499518"
+    "fetched_at": "2026-12-21T07:17:55.361400"
   },
   {
-    "id": "c70e49d52c51",
-    "title": "Slump in China Tech Triggers Record Options Trading in Hong Kong",
-    "summary": "Hang Seng Tech Index derivatives are emerging as a bright spot in Hong Kong’s options market, whose overall growth has slowed this year.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-21/slump-in-china-tech-triggers-record-options-trading-in-hong-kong",
-    "published": "Mon, 21 Dec 2026 00:00:00 GMT",
+    "id": "2e114ecd565b",
+    "title": "Kering Takes €1.2 Billion Impairment on Its 30% Valentino Stake",
+    "summary": "French luxury group Kering is taking a €1.2 billion ($1.3 billion) impairment on its 30% stake in Italian fashion company Valentino.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-21/kering-takes-1-2-billion-impairment-on-its-30-valentino-stake",
+    "published": "Mon, 21 Dec 2026 07:02:14 GMT",
     "source": "Bloomberg",
-    "fetched_at": "2026-12-21T01:05:12.499522"
+    "fetched_at": "2026-12-21T07:17:55.361403"
   },
   {
-    "id": "6dc9101b5acd",
-    "title": "Gold Steadies as Traders Track Higher Dollar Ahead of Key Data",
-    "summary": "Gold steadied as traders assessed the impact of a stronger dollar ahead of key US inflation data this week.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-20/gold-steadies-as-traders-track-higher-dollar-ahead-of-key-data",
-    "published": "Sun, 20 Dec 2026 23:44:11 GMT",
+    "id": "6c6d01bbba15",
+    "title": "FTSE 100 Live: UK Stocks Set to Dip and Miss Out on Broader Rally",
+    "summary": "",
+    "link": "https://www.bloomberg.com/news/live-blog/2026-12-21/ftse-100-live-updates-pound-bonds-burnham-ai-stocks-oil-prices-what-s-moving-uk-markets-right-now-markets-today",
+    "published": "Mon, 21 Dec 2026 06:54:18 GMT",
     "source": "Bloomberg",
-    "fetched_at": "2026-12-21T01:05:12.499525"
+    "fetched_at": "2026-12-21T07:17:55.361407"
+  },
+  {
+    "id": "ef3440f9f4eb",
+    "title": "From Pimco to BlackRock, the Top Emerging-Market Trades for 2027",
+    "summary": "All across emerging markets, bonds and currencies were rallying as the Federal Reserve’s interest-rate cuts and the dollar’s slide sent investors hunting for bigger payouts around the globe. By the time 2025 drew to a close, such an optimistic consensus had taken hold that, as Bank of America Corp. strategist David Hauner put it, “EM bears had gone extinct.”",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-20/from-pimco-to-blackrock-the-top-emerging-market-trades-for-2027",
+    "published": "Sun, 20 Dec 2026 13:30:00 GMT",
+    "source": "Bloomberg",
+    "fetched_at": "2026-12-21T07:17:55.361410"
+  },
+  {
+    "id": "35fbb1129d74",
+    "title": "US Senate Passes AI Chip Controls Aimed at China",
+    "summary": "\"Bloomberg: The Asia Trade\" brings you everything you need to know to get ahead as the trading day begins in Asia. Bloomberg TV is live from Sydney with Haidi Stroud-Watts, getting insight and analysis from newsmakers and industry leaders on the biggest stories shaping global markets. (Source: Bloomberg)",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-21/the-asia-trade-12-21-2026-video",
+    "published": "Mon, 21 Dec 2026 06:46:38 GMT",
+    "source": "Bloomberg",
+    "fetched_at": "2026-12-21T07:17:55.361413"
+  },
+  {
+    "id": "02e8d4a3c48a",
+    "title": "Mahdi: No Significant Shift of Wealth Out of UAE",
+    "summary": "The UAE is holding its ground as a global wealth hub despite geopolitical tensions, with international banks continuing to expand their presence in the region. Salman Mahdi, Global Vice Chairman of Deutsche Bank’s Private Bank, told Abeer Abu Omar on Horizons Middle East and Africa that he sees no significant shifts in wealth flows out of the region. (Source: Bloomberg)",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-21/mahdi-no-significant-shift-of-wealth-out-of-uae-video",
+    "published": "Mon, 21 Dec 2026 06:40:02 GMT",
+    "source": "Bloomberg",
+    "fetched_at": "2026-12-21T07:17:55.361416"
+  },
+  {
+    "id": "196f04b31bba",
+    "title": "US, China Begin Trade Talks in New York",
+    "summary": "\"Bloomberg: The Asia Trade\" brings you everything you need to know to get ahead as the trading day begins in Asia. Bloomberg TV is live from Sydney with Haidi Stroud-Watts and Paul Allen, getting insight and analysis from newsmakers and industry leaders on the biggest stories shaping global markets. (Source: Bloomberg)",
+    "link": "https://www.bloomberg.com/news/videos/2026-09-21/the-asia-trade-9-21-2026-video",
+    "published": "Mon, 21 Sep 2026 04:25:15 GMT",
+    "source": "Bloomberg",
+    "fetched_at": "2026-12-21T07:17:55.361419"
+  },
+  {
+    "id": "da0f407d62a0",
+    "title": "OYO Parent PRISM Sees Growth in India, Southeast Asia",
+    "summary": "PRISM, the parent company of OYO, expects India and Southeast Asia to drive growth. Founder and Group CEO Ritesh Agarwal spoke to Bloomberg about the company's global expansion, AI-powered hotel operations, profitability and outlook following its stock market debut. (Source: Bloomberg)",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-21/oyo-parent-prism-sees-growth-in-india-southeast-asia-video",
+    "published": "Mon, 21 Dec 2026 06:11:30 GMT",
+    "source": "Bloomberg",
+    "fetched_at": "2026-12-21T07:17:55.361423"
+  },
+  {
+    "id": "f8502c59ea8d",
+    "title": "Black Box CEO Expects Stronger Fiscal 2028",
+    "summary": "Black Box CEO and Whole-time Director Sanjeev Verma expects fiscal 2028 to be better than fiscal 2027, citing a strong deal pipeline. He spoke to Yvonne Man on Bloomberg's Insight after the company secured two back-to-back data center orders from US hyperscalers. (Source: Bloomberg)",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-21/black-box-ceo-expects-stronger-fiscal-2028-video",
+    "published": "Mon, 21 Dec 2026 06:10:55 GMT",
+    "source": "Bloomberg",
+    "fetched_at": "2026-12-21T07:17:55.361428"
+  },
+  {
+    "id": "f95ff999b087",
+    "title": "Malaysia’s Palm Oil Glut Squeezes Growers as Mills Cut Buying",
+    "summary": "Malaysian palm oil growers are being squeezed as some independent mills and dealers slash purchase prices and cut back on fresh fruit buying, with record inventories straining storage capacity.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-21/malaysia-s-palm-oil-glut-squeezes-growers-as-mills-cut-buying",
+    "published": "Mon, 21 Dec 2026 06:00:20 GMT",
+    "source": "Bloomberg",
+    "fetched_at": "2026-12-21T07:17:55.361431"
+  },
+  {
+    "id": "59cea89c5d0e",
+    "title": "No. 1 Stock Market in 2026 Gets Surprise Lift From Euro Adoption",
+    "summary": "Bulgaria’s first year as a member of the eurozone is ending with a surprise that few, if any, saw coming: the country’s stock index is the world’s best performer in 2026.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-21/no-1-stock-market-in-2026-gets-surprise-lift-from-euro-adoption",
+    "published": "Mon, 21 Dec 2026 06:00:00 GMT",
+    "source": "Bloomberg",
+    "fetched_at": "2026-12-21T07:17:55.361434"
   },
   {
     "id": "d765305cfce3",
     "title": "Latest Oil Market News and Analysis for Dec. 21",
-    "summary": "Oil rose as Iran intensified attacks on shipping in the Middle East and Tehran-backed Houthi rebels targeted a Saudi Arabian port.",
+    "summary": "Oil rose for a fourth day as Iran intensified attacks on shipping and Tehran-backed Houthi rebels targeted a Saudi Arabian port.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-20/latest-oil-market-news-and-analysis-for-dec-21",
     "published": "Sun, 20 Dec 2026 23:05:12 GMT",
     "source": "Bloomberg",
-    "fetched_at": "2026-12-21T01:05:12.499529"
+    "fetched_at": "2026-12-21T07:17:55.361437"
   },
   {
-    "id": "c31fc166ba13",
-    "title": "Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify",
-    "summary": "Two tankers were struck in a drone attack in Iraq’s territorial waters on Sunday, the latest incident targeting merchant shipping near OPEC’s second-largest producer.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-20/two-tankers-hit-off-iraq-as-attacks-on-mideast-ships-intensify",
-    "published": "Sun, 20 Dec 2026 20:36:26 GMT",
+    "id": "351a7701ffb5",
+    "title": "Barisan to Quit Malaysia’s Government, Blaming PM Anwar",
+    "summary": "Malaysia’s Deputy Prime Minister Ahmad Zahid Hamidi said he and other Barisan Nasional lawmakers have quit the government, claiming interference by Prime Minister Anwar Ibrahim and declaring no confidence in his administration.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-21/malaysia-s-barisan-nasional-pulls-support-for-anwar-government",
+    "published": "Mon, 21 Dec 2026 01:50:57 GMT",
     "source": "Bloomberg",
-    "fetched_at": "2026-12-21T01:05:12.499532"
+    "fetched_at": "2026-12-21T07:17:55.361441"
   },
   {
-    "id": "8c25f7fe581c",
-    "title": "Israel Gives Hamas Three Months to Disarm or Face Action",
-    "summary": "Israeli Defense Minister Avigdor Liberman gave Hamas three months to disarm itself or face potential military action.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-20/israel-gives-hamas-three-months-to-disarm-or-face-action",
-    "published": "Sun, 20 Dec 2026 20:23:06 GMT",
+    "id": "7de38743d2b8",
+    "title": "Huafa Offshore Bonds Jump as Guangdong Authorities Calm Fears",
+    "summary": "Distressed Chinese conglomerate Zhuhai Huafa Group Co.’s dim sum notes hit a 10-day high on Monday, after Guangdong authorities said that the company’s bond repayment plans show its commitment to honor its debt obligations.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-21/huafa-offshore-bonds-jump-as-guangdong-authorities-calm-fears",
+    "published": "Mon, 21 Dec 2026 04:27:36 GMT",
     "source": "Bloomberg",
-    "fetched_at": "2026-12-21T01:05:12.499536"
+    "fetched_at": "2026-12-21T07:17:55.361444"
   },
   {
-    "id": "877f6ed29bc8",
-    "title": "Bond Traders Look to January Data With 2027 Fed Bets at Stake",
-    "summary": "The US Treasuries market is looking past the year-end holidays to fresh inflation and jobs data next month to determine whether 10-year yields remain anchored around 5%, not far below multidecade highs.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-20/bond-traders-look-to-january-data-with-2027-fed-bets-at-stake",
-    "published": "Sun, 20 Dec 2026 20:00:00 GMT",
+    "id": "5b26e8b1dcb4",
+    "title": "IMAX on \"Dunesday\" Opening in APAC",
+    "summary": "Daniel Manwaring, IMAX Managing Director for Asia Pacific and CEO of IMAX China, discusses the \"Dunesday\" opening weekend box office performance and cinemagoers' viewing trends. He speaks exclusively on \"Bloomberg: The China Show.\" (Source: Bloomberg)",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-21/imax-on-dunesday-opening-in-apac-video",
+    "published": "Mon, 21 Dec 2026 04:11:02 GMT",
     "source": "Bloomberg",
-    "fetched_at": "2026-12-21T01:05:12.499539"
+    "fetched_at": "2026-12-21T07:17:55.361447"
   },
   {
-    "id": "61289992d8fe",
-    "title": "Bookmarked: News Stories On Our Reading List",
-    "summary": "Declining mistletoe sales in the UK, L’Oréal’s expansion into cosmetic injectables, American Airlines’ plans for a new entry-level loyalty tier and a recent outage at restaurant reservation platform Resy. Join hosts David Gura, Christina Ruffini and Lisa Mateo on Bloomberg This Weekend for Bookmarked, where they share stories that caught their attention over the past week. (Source: Bloomberg)",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-20/bookmarked-news-stories-on-our-reading-list-video",
-    "published": "Sun, 20 Dec 2026 17:01:56 GMT",
+    "id": "9f78fab4cee8",
+    "title": "China Becomes Even More Dependent on US Ethane Due to Iran War",
+    "summary": "Chinese imports of US ethane surged this year due to war-related disruptions to Middle East shipments, leaving Beijing more dependent on Washington for supplies of the petrochemical feedstock.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-21/china-becomes-even-more-dependent-on-us-ethane-due-to-iran-war",
+    "published": "Mon, 21 Dec 2026 03:58:53 GMT",
     "source": "Bloomberg",
-    "fetched_at": "2026-12-21T01:05:12.499543"
+    "fetched_at": "2026-12-21T07:17:55.361450"
   },
   {
-    "id": "aacd202b9493",
-    "title": "JD Vance Criticized for Midterm Losses, Market Looking Ahead for 2027",
-    "summary": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by Jorge Perez, Related Group, Founding Executive Chairman, Tony Crescenzi, Executive VP and Generalist Portfolio Manager at PIMCO, Zachary & Jerry Pozniak, Jeeves of Belgravia New York, Rep. Glenn Ivey (D-MD), Appropriations & Ethics Committees, Leslie Shedd, Rising Communications, President and Ravi Gupta, Fmr. Obama Official. (Source: Bloomberg)",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-20/bloomberg-this-weekend-12-20-2026-video",
-    "published": "Sun, 20 Dec 2026 17:00:29 GMT",
+    "id": "c09bc50f4db1",
+    "title": "Wall Street’s China Stock Bets Go Awry in 2026",
+    "summary": "Wall Street keeps betting on a revival in Chinese stocks. And while  much of what underpinned that optimism has failed to materialize, JPMorgan, Goldman Sachs, and Morgan Stanley are still forecasting gains in 2027. Bloomberg’s Winnie Hsu has more. (Source: Bloomberg)",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-21/wall-street-s-china-stock-bets-go-awry-in-2026-video",
+    "published": "Mon, 21 Dec 2026 03:54:03 GMT",
     "source": "Bloomberg",
-    "fetched_at": "2026-12-21T01:05:12.499546"
+    "fetched_at": "2026-12-21T07:17:55.361454"
   },
   {
-    "id": "378764abe4e1",
-    "title": "Treasury Needs Better Leadership, Lutnick ‘Needs to Go,’ says Rep. Ivey",
-    "summary": "Rep. Glenn Ivey (D-MD)  joins Bloomberg This Weekend to call for Commerce Secretary Howard Lutnick’s departure, stronger AI chip export controls and greater corporate accountability amid the Nvidia controversy. Speaking with hosts David Gura and Christina Ruffini, Ivey also calls for congressional oversight of US military strikes on boats in the Caribbean and discusses opportunities for bipartisan cooperation following the passage of the Safe Access to Cash Act. (Source: Bloomberg)",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-20/lutnick-needs-to-go-says-rep-ivey-video",
-    "published": "Sun, 20 Dec 2026 16:41:45 GMT",
+    "id": "2c7ea1d36d78",
+    "title": "India Eyes Banking Reforms in Unusually Short Parliament Session",
+    "summary": "Prime Minister Narendra Modi’s administration will seek to advance key banking and corporate reforms in an unusually short winter session of parliament starting Monday, with just seven days of sittings scheduled — less than half the number last year.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-21/india-eyes-banking-reforms-in-unusually-short-parliament-session",
+    "published": "Mon, 21 Dec 2026 03:50:17 GMT",
     "source": "Bloomberg",
-    "fetched_at": "2026-12-21T01:05:12.499549"
+    "fetched_at": "2026-12-21T07:17:55.361457"
   },
   {
-    "id": "04fdd888359a",
-    "title": "US Employers Rethink Spousal Health Benefits",
-    "summary": "Bloomberg’s Taylor Nicole Rogers joins Bloomberg This Weekend to discuss how rising health care costs are prompting nearly a third of large US employers to impose surcharges or restrict coverage for spouses who have access to insurance through their own jobs. Speaking with hosts David Gura and Christina Ruffini, Rogers examines how companies including Disney and Albertsons are scaling back spousal benefits, leaving families facing potentially higher expenses and more complicated health care decisions. (Source: Bloomberg)",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-20/us-employers-rethink-spousal-health-benefits-video",
-    "published": "Sun, 20 Dec 2026 16:20:42 GMT",
+    "id": "fad9f6cb8f1a",
+    "title": "HKMA Orders Banks to Review Cybersecurity Defenses, Says Report",
+    "summary": "The Hong Kong Monetary Authority has ordered banks across the city to immediately carry out fresh cybersecurity checks after a spate of attacks and data breaches, local media outlet Sing Tao Daily reported.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-21/hkma-orders-banks-to-review-cybersecurity-defenses-says-report",
+    "published": "Mon, 21 Dec 2026 03:33:16 GMT",
     "source": "Bloomberg",
-    "fetched_at": "2026-12-21T01:05:12.499554"
-  },
-  {
-    "id": "da42a0428f1d",
-    "title": "South East Water Mulls Funding Options Including New Investors",
-    "summary": "South East Water’s shareholders are exploring options including introducing new investors into the business, the company said on Sunday.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-20/south-east-water-mulls-funding-options-including-new-investors",
-    "published": "Sun, 20 Dec 2026 16:05:59 GMT",
-    "source": "Bloomberg",
-    "fetched_at": "2026-12-21T01:05:12.499557"
-  },
-  {
-    "id": "300b913a9df5",
-    "title": "What It Takes to Rebuild Black Wall Street",
-    "summary": "More than a century after the destruction of Black Wall Street, North Tulsa is trying to reverse generations of disinvestment through housing, business development, philanthropy and entrepreneurship. The Greenwood Trust aims to raise $105 million for housing, business loans, scholarships and cultural preservation, while other public and private investments are bringing new housing, businesses and technology ambitions to a part of Tulsa whose recovery has lagged behind the broader city.  (Source: Bloomberg)",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-20/what-it-takes-to-rebuild-black-wall-street-video",
-    "published": "Sun, 20 Dec 2026 16:02:45 GMT",
-    "source": "Bloomberg",
-    "fetched_at": "2026-12-21T01:05:12.499560"
-  },
-  {
-    "id": "6257c3440cc3",
-    "title": "PIMCO Sees Strong Outlook for Bonds in 2027",
-    "summary": "PIMCO Executive Vice President and Portfolio Manager Tony Crescenzi joins Bloomberg This Weekend to discuss his favorable outlook for bonds in 2027, citing expectations for slower economic growth, easing inflation and confidence in Federal Reserve Chair Kevin Warsh’s monetary policy. Speaking with hosts David Gura and Christina Ruffini, Crescenzi also explains why he expects AI infrastructure debt issuance to remain strong despite more measured financing and growing demands for transparency from data center developers. (Source: Bloomberg)",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-20/pimco-sees-strong-outlook-for-bonds-in-2027-video",
-    "published": "Sun, 20 Dec 2026 15:48:04 GMT",
-    "source": "Bloomberg",
-    "fetched_at": "2026-12-21T01:05:12.499564"
-  },
-  {
-    "id": "f2ac92d7ba97",
-    "title": "Jeeves of New York on the Hidden Cost of Luxury Fashion",
-    "summary": "Jeeves of New York’s Jerry and Zach Pozniak join Bloomberg This Weekend to discuss declining garment durability, the challenges of cleaning increasingly complex luxury clothing and why higher prices don’t necessarily translate into better quality. Speaking with Christina Ruffini and Lisa Mateo, the father-son duo shares practical garment care advice and explains how social media has helped the family business reach a new generation of customers. (Source: Bloomberg)",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-20/jeeves-of-new-york-on-the-hidden-cost-of-luxury-fashion-video",
-    "published": "Sun, 20 Dec 2026 15:30:29 GMT",
-    "source": "Bloomberg",
-    "fetched_at": "2026-12-21T01:05:12.499567"
-  },
-  {
-    "id": "00da1b04d46b",
-    "title": "What We Learned About AI in 2026",
-    "summary": "From unprecedented spending to market volatility and growing fears of a bubble, 2026 was a topsy-turvy year in AI. Harvard Economics Professor Jason Furman explains why he’s getting nervous about the US jobs market and would push the pause button if he could, while Craig Moffett of MoffettNathanson explains the ‘tug of war’ going on in markets over AI. (Source: Bloomberg)",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-20/what-we-learned-about-ai-in-2026-video",
-    "published": "Sun, 20 Dec 2026 15:04:11 GMT",
-    "source": "Bloomberg",
-    "fetched_at": "2026-12-21T01:05:12.499570"
-  },
-  {
-    "id": "8ee3f14ec67e",
-    "title": "US Senate Confirms New Wall Street Regulators, CFPB Director",
-    "summary": "The US Senate confirmed a new head of the Consumer Financial Protection Bureau in addition to members of the Securities and Exchange Commission and the Commodity Futures Trading Commission, shoring up financial regulators that have been operating with some vacancies and temporary leadership.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-20/us-senate-confirms-new-wall-street-regulators-cfpb-director",
-    "published": "Sun, 20 Dec 2026 14:33:51 GMT",
-    "source": "Bloomberg",
-    "fetched_at": "2026-12-21T01:05:12.499573"
-  },
-  {
-    "id": "7c7dc6ec3783",
-    "title": "BTW: Headlines You May Have Missed",
-    "summary": "The opening of the Guggenheim Abu Dhabi, the growing popularity of old fashioned cocktails in airport lounges, Pop Mart’s New York City retail expansion amid questions about Labubu’s staying power and the challenges parents face preparing second dinners. Join Christina Ruffini, David Gura and Lisa Mateo for a roundup of headlines you may have missed, but gotta see. (Source: Bloomberg)",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-20/btw-headlines-you-may-have-missed-video",
-    "published": "Sun, 20 Dec 2026 14:10:22 GMT",
-    "source": "Bloomberg",
-    "fetched_at": "2026-12-21T01:05:12.499576"
-  },
-  {
-    "id": "e1842f20ecbb",
-    "title": "Chastened Stock Watchers Sees Rocky Path to Eventual Gains in 2027",
-    "summary": "In mid-September, as the S&amp;P 500 Index was marching toward a high above 7,800, Jefferies LLC’s Jane Gibbons predicted the gauge would surge to 9,000 by the end of 2027 on the back of strong earnings.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-20/chastened-stock-watchers-sees-rocky-path-to-eventual-gains-in-2027",
-    "published": "Sun, 20 Dec 2026 14:00:01 GMT",
-    "source": "Bloomberg",
-    "fetched_at": "2026-12-21T01:05:12.499580"
+    "fetched_at": "2026-12-21T07:17:55.361460"
   }
 ]
